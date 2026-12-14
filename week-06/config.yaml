@@ -1,0 +1,6 @@
+source: "module-06/data/sales_week3.csv"
+top: 5
+by: "revenue"
+group: "item"
+include_cancelled: false
+log_level: "WARNING"
